@@ -26,6 +26,25 @@ class TestPracticeT4(BaseClass):
         assert "$38.00" in Prices
         log.info("This is the updated price of the product")
 
+        HoverButton.Pagescroll()
+        AvaliCheck = HoverButton.AvalCheck().text
+        assert "2147483431 In Stock" in AvaliCheck
+        ModelNum = HoverButton.ModelCheck().text
+        assert "556240" in ModelNum
+
+        HoverButton.AddtoCart().click()
+        HoverButton.UpdateQunt().clear()
+        HoverButton.UpdateQunt().send_keys("3")
+        HoverButton.UpdateBut().click()
+        FinalPrice = HoverButton.FinalAmount().text
+        assert "$114.00" in FinalPrice
+
+
+
+
+
+
+
 
 
 

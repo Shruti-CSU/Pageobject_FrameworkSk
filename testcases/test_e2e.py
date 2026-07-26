@@ -38,6 +38,7 @@ class Testone(BaseClass):
         CheckoutTest.FinalCheckout().click()
         ConfirmTest.EnterName().send_keys("ind")
 
+
         self.waitforlinkpresence("India")
         
         ConfirmTest.SelectName().click()
